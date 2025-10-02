@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Metric Interior Designs to discuss your project. Send a message and we’ll get back to you soon.">
+    <link rel="canonical" href="/Contact_Page.html">
+    <meta name="keywords" content="contact interior designer, contact Metric Interior Designs, design inquiry">
+    <meta name="author" content="Metric Interior Designs">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact Metric Interior Designs">
+    <meta property="og:description" content="We’d love to hear about your project. Get in touch with our team.">
+    <meta property="og:url" content="/Contact_Page.html">
+    <meta property="og:image" content="images/Metric-Interior-design-Log.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact Metric Interior Designs">
+    <meta name="twitter:description" content="Send us a message about your space and vision.">
+    <meta name="twitter:image" content="images/Metric-Interior-design-Log.png">
+    <link rel="shortcut icon" href="images/Metric-Interior-design-Log.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/Contact_Page.css">
+    <title>Metric Interior Designs</title>
+</head>
+  
+<body>
+
+    <nav id="nav"> <!--This is the navigation section-->
+        <div id="logo">
+            <a href="index.html">
+                <img src="images/Metric-Interior-design-Log.png" alt="Metric Interior Designs Logo" id="logo-image">
+            </a>
+        </div>
+        <button id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul class="nav-links" id="primary-navigation">
+            <li><a href="index.html" id="home">Home</a></li>
+            <li><a href="projects.html" id="project">Projects</a></li>
+            <li><a href="About_Page.html" id="about">About Us</a></li>
+
+            <div>
+                <button class="nav-btn"><a href="SignUp_Page.html" id="signup">SignUp</a></button>
+                <button class="nav-btn"><a href="LogIn_Page.html" id="login">LogIn</a></button>
+            </div>
+        </ul>
+
+       
+    </nav>
+    <main id="contact">
+        <section class="contact-hero">
+            <h1>Contact Us</h1>
+            <p>We’d love to hear about your project. Send us a message!</p>
+        </section>
+        <section class="contact-form-section">
+            <img src="images/pexels-heyho-5998051.jpg" alt="Showroom" style="width:100%; max-height:300px; object-fit:cover; border-radius:6px; margin-bottom:12px;">
+            <form id="contact-form" data-validate="true">
+                <label>
+                    Name
+                    <input type="text" name="name" data-required="true" placeholder="Your name">
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" data-required="true" placeholder="you@example.com">
+                </label>
+                <label>
+                    Message
+                    <textarea name="message" rows="5" data-required="true" placeholder="Tell us about your space..."></textarea>
+                </label>
+                <button type="submit" class="nav-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+
+        <div>
+            <p>&copy;Metric Interior Designs</p>
+        </div>
+
+    </footer>
+
+    <script src="javascript/nav.js"></script>
+    <script src="javascript/forms.js"></script>
+</body>
+</html>

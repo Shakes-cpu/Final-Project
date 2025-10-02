@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Metric Interior Designs’ project gallery—living rooms, kitchens, bedrooms, and workspaces crafted with care.">
+    <link rel="canonical" href="/projects.html">
+    <meta name="keywords" content="interior design projects, portfolio, gallery, living room, kitchen, workspace">
+    <meta name="author" content="Metric Interior Designs">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Interior Design Projects | Metric Interior Designs">
+    <meta property="og:description" content="A curated selection of interiors we’ve designed and delivered.">
+    <meta property="og:url" content="/projects.html">
+    <meta property="og:image" content="images/Metric-Interior-design-Log.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Interior Design Projects | Metric Interior Designs">
+    <meta name="twitter:description" content="Browse our latest interior design work across styles and spaces.">
+    <meta name="twitter:image" content="images/Metric-Interior-design-Log.png">
+    <link rel="shortcut icon" href="images/Metric-Interior-design-Log.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/projects.css">
+    <title>Metric Interior Designs</title>
+</head>
+  
+<body>
+
+    <nav id="nav"> <!--This is the navigation section-->
+        <div id="logo">
+            <a href="index.html">
+                <img src="images/Metric-Interior-design-Log.png" alt="Metric Interior Designs Logo" id="logo-image">
+            </a>
+        </div>
+        <button id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul class="nav-links" id="primary-navigation">
+            <li><a href="index.html" id="home">Home</a></li>
+            <li><a href="About_Page.html" id="about-us">About Us</a></li>
+            <li><a href="Contact_Page.html" id="contact-us">Contact Us</a></li>
+
+            <div>
+                <button class="nav-btn"><a href="SignUp_Page.html" id="signup">SignUp</a></button>
+                <button class="nav-btn"><a href="LogIn_Page.html" id="login">LogIn</a></button>
+            </div>
+        </ul>
+
+       
+    </nav>
+    <main id="projects">
+        <section class="projects-hero">
+            <h1>Our Projects</h1>
+            <p>A curated selection of interiors we’ve designed and delivered.</p>
+        </section>
+
+        <section class="projects-grid" id="project-gallery">
+            <figure class="project-card">
+                <img src="images/marcel-strauss-CybeDUWowgw-unsplash.jpg" alt="Contemporary living room">
+                <figcaption>Contemporary Living Room</figcaption>
+            </figure>
+            <figure class="project-card">
+                <img src="images/lissete-laverde-Op1TRxpm40o-unsplash.jpg" alt="Minimal kitchen design">
+                <figcaption>Minimal Kitchen</figcaption>
+            </figure>
+            <figure class="project-card">
+                <img src="images/pexels-heyho-5998051.jpg" alt="Cozy bedroom">
+                <figcaption>Cozy Bedroom</figcaption>
+            </figure>
+            <figure class="project-card">
+                <img src="images/lisa-anna-Bj5JEpzOJUI-unsplash.jpg" alt="Modern workspace">
+                <figcaption>Modern Workspace</figcaption>
+            </figure>
+        </section>
+
+        <div id="lightbox" class="lightbox" style="display:none; align-items:center; justify-content:center; position:fixed; inset:0; background: rgba(0,0,0,0.7);">
+            <img id="lightbox-img" src="" alt="Expanded project" style="max-width:90%; max-height:90%;">
+        </div>
+    </main>
+
+    <footer>
+
+        <div>
+            <p>&copy;Metric Interior Designs</p>
+        </div>
+
+    </footer>
+
+    <script src="javascript/nav.js"></script>
+    <script src="javascript/gallery.js"></script>
+</body>
+</html>

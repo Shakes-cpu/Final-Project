@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Create your Metric Interior Designs account to save preferences and manage inquiries.">
+    <link rel="canonical" href="/SignUp_Page.html">
+    <meta name="author" content="Metric Interior Designs">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sign Up | Metric Interior Designs">
+    <meta property="og:description" content="Create your account with Metric Interior Designs.">
+    <meta property="og:url" content="/SignUp_Page.html">
+    <meta property="og:image" content="images/Metric-Interior-design-Log.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Sign Up | Metric Interior Designs">
+    <meta name="twitter:description" content="Create your account.">
+    <meta name="twitter:image" content="images/Metric-Interior-design-Log.png">
+    <link rel="shortcut icon" href="images/Metric-Interior-design-Log.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/SignUp.css">
+    <title>Metric Interior Designs</title>
+
+</head>
+  
+<body>
+
+    <nav id="nav"> <!--This is the navigation section-->
+        <div id="logo">
+            <a href="index.html">
+                <img src="images/Metric-Interior-design-Log.png" alt="Metric Interior Designs Logo" id="logo-image">
+            </a>
+        </div>
+        <button id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul class="nav-links" id="primary-navigation">
+            <li><a href="index.html" id="home">Home</a></li>
+            <li><a href="projects.html" id="project">Projects</a></li>
+            <li><a href="About_Page.html" id="about">About Us</a></li>
+            <li><a href="Contact_Page.html" id="contact-us">Contact Us</a></li>
+
+            <div>
+                <button class="nav-btn"><a href="LogIn_Page.html" id="login">LogIn</a></button>
+            </div>
+        </ul>
+
+       
+    </nav>
+    <main id="signup">
+        <section class="signup-hero">
+            <h1>Create Your Account</h1>
+        </section>
+        <section class="signup-form-section">
+            <img src="images/pexels-enson-2155343886-33971228.jpg" alt="Materials board" style="width:100%; max-height:240px; object-fit:cover; border-radius:6px; margin-bottom:12px;">
+            <form id="signup-form" data-validate="true">
+                <label>
+                    Full Name
+                    <input type="text" name="name" data-required="true" placeholder="Your full name">
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" data-required="true" placeholder="you@example.com">
+                </label>
+                <label>
+                    Password
+                    <input type="password" name="password" data-required="true" placeholder="At least 6 characters">
+                </label>
+                <label>
+                    Confirm Password
+                    <input type="password" name="confirmPassword" data-required="true" placeholder="Re-enter your password">
+                </label>
+                <button type="submit" class="nav-btn">Sign Up</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+
+        <div>
+            <p>&copy;Metric Interior Designs</p>
+        </div>
+
+    </footer>
+
+    <script src="javascript/nav.js"></script>
+    <script src="javascript/forms.js"></script>
+</body>
+</html>
